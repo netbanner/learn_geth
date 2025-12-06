@@ -20,7 +20,7 @@ func main() {
 	}
 
 	log.Println("Connected to Ethereum Sepolia RPC")
-	privateKey, err := crypto.HexToECDSA("8bc8c9bd37ff65dbca5e14583ee17c00450112cf000926fb1fbc156afdd2ab53")
+	privateKey, err := crypto.HexToECDSA("f65dbca5e14583ee17c00450112cf000926fb1fbc156afdd2ab53")
 
 	// 使用变量，例如打印公钥地址
 	publicKey := privateKey.Public()

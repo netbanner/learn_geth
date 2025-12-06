@@ -29,7 +29,7 @@ func main() {
 		log.Fatal(err)
 	}
 
-	privateKey, err := crypto.HexToECDSA("8bc8c9bd37ff65dbca5e14583ee17c00450112cf000926fb1fbc156afdd2ab53")
+	privateKey, err := crypto.HexToECDSA("7ff65dbca5e14583ee17c00450112cf000926fb1fbc156afdd2ab53")
 	if err != nil {
 		log.Fatal(err)
 	}
