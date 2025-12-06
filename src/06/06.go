@@ -22,11 +22,8 @@ func main() {
 		log.Fatal(err)
 	}
 
-<<<<<<< HEAD
-	privateKey, err := crypto.HexToECDSA("8bc8c9bd37ff65dbca5e14583ee17c00450112cf000926fb1fbc156afdd2ab53")
-=======
 	privateKey, err := crypto.HexToECDSA("ff65dbca5e14583ee17c00450112cf000926fb1fbc156afdd2ab53")
->>>>>>> 0d3aefe (goeth学习)
+
 	if err != nil {
 		log.Fatal(err)
 	}
